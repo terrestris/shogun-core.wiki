@@ -2,9 +2,7 @@ Welcome to the SHOGun2 wiki. This document is intended for developers that would
 
 Below you will find an overview of the content of this wiki:
 
-**This wiki will soon be filled with content!**
-
-* Introduction
+* [[Introduction|Introduction]]
   * What is SHOGun2?
   * Tools and Requirements
 * Source Code
@@ -22,4 +20,6 @@ Below you will find an overview of the content of this wiki:
     * shogun2-service
   * shogun2-init
   * shogun2-web
-  * shogun2-webapp-archetype
+  * shogun2-webap> p-archetype
+
+**This wiki will soon be filled with additionial content!**
