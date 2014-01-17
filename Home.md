@@ -20,6 +20,6 @@ Below you will find an overview of the content of this wiki:
     * shogun2-service
   * shogun2-init
   * shogun2-web
-  * shogun2-webap> p-archetype
+  * shogun2-webapp-archetype
 
 **This wiki will soon be filled with additionial content!**
