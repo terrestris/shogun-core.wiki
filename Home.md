@@ -1,4 +1,4 @@
-Welcome to the SHOGun2 wiki. This document is intended for developers that would like to support the development of this software.
+Welcome to the SHOGun2 wiki. This document is intended for developers who would like to support the development of this software.
 
 Below you will find an overview of the content of this wiki:
 
