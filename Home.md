@@ -5,7 +5,7 @@ Below you will find an overview of the content of this wiki:
 * [[Introduction|Introduction]]
   * [[What is SHOGun2?|Introduction#wiki-what-is-shogun2]]
   * [[Tools and Requirements|Introduction#wiki-tools-and-requirements]]
-* Getting started
+* [[Getting started|Getting-started]]
   * Checking out the sources
   * Build with maven
   * Using Eclipse as IDE
