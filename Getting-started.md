@@ -1,4 +1,4 @@
-## Checking out the sources
+### Checking out the sources
 1. Lorem ipsum dolorem...
 
 ### Building with maven
