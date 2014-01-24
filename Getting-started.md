@@ -27,7 +27,7 @@ $ cd shogun2
 2. Go to the /src directory, which contains all the SHOGun2-Modules.
 3. Execute 'mvn clean install' to install the SHOGun2-artifacts to your local maven repository.
 
-### Using Eclipse IDE with integrated Tomcat
+### Using Eclipse with integrated Tomcat
 
 4. Execute 'mvn eclipse:eclipse' to create Eclipse project files.
 5. Open Eclipse
