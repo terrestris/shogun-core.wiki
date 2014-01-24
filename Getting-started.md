@@ -25,16 +25,26 @@ $ cd shogun2
 
 ### Building with maven
 
-1. Checkout this repository
-2. Go to the /src directory, which contains all the SHOGun2-Modules.
-3. Execute 'mvn clean install' to install the SHOGun2-artifacts to your local maven repository.
+Execute
+
+```
+$ mvn clean install
+```
+
+to install all SHOGun2-artifacts to your local maven repository.
 
 ### Using Eclipse with integrated Tomcat
 
-4. Execute 'mvn eclipse:eclipse' to create Eclipse project files.
-5. Open Eclipse
-6. File -> Import -> Existing Projects into Workspace
-7. Select the SHOGun2 directory you just checked out in 1. as the root directory.
-8. Finish the import
+Execute
 
-9. In case of a successful import, dependent modules should reference each other. For example, you could check, if the DAO-Project references the Model-project by right-clicking on the DAO-project -> Properties -> Java Build Path. In the "Projects"-Tab there should be an entry for the "shogun2-model"-project.
+```
+$ mvn clean install
+```
+
+to create Eclipse-`.project` files (and more).
+
+If you open Eclipse now, you can go to `File -> Import -> Existing Projects into Workspace` and select the shogun2 root-directory (the one you just checked out above).
+
+You now should some projects (one for each with packaging `jar`) that you can import by clicking on `Finish import`.
+
+In case of a successful import, dependent projects/modules should reference each other. For example, you could check, if the DAO-Project references the Model-project by `right-clicking on the DAO-project -> Properties -> Java Build Path`. In the `Projects`-Tab there should be an entry for the `shogun2-model`-project.
