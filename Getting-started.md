@@ -38,7 +38,7 @@ to install all SHOGun2-artifacts to your local maven repository.
 Execute
 
 ```
-$ mvn clean install
+$ mvn eclipse:clean eclipse:eclipse
 ```
 
 to create Eclipse-`.project` files (and more).
