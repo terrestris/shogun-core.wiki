@@ -3,8 +3,8 @@ Welcome to the SHOGun2 wiki. This document is intended for developers that would
 Below you will find an overview of the content of this wiki:
 
 * [[Introduction|Introduction]]
-  * [[What is SHOGun2?|Introduction#what-is-shogun2]]
-  * [[Tools and Requirements|Introduction#tools-and-requirements]]
+  * [[What is SHOGun2?|Introduction#wiki-what-is-shogun2]]
+  * [[Tools and Requirements|Introduction#wiki-tools-and-requirements]]
 * Getting started
   * Checking out the sources
   * Build with maven
