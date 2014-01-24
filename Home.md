@@ -7,7 +7,7 @@ Below you will find an overview of the content of this wiki:
   * [[Tools and Requirements|Introduction#wiki-tools-and-requirements]]
 * [[Getting started|Getting-started]]
   * Checking out the sources
-  * Build with maven
+  * Building with maven
   * Using Eclipse as IDE
 * Basic Concepts
 * Source Code
