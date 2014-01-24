@@ -16,7 +16,7 @@ Maven is using [POM](http://maven.apache.org/pom.html)s (XML files) to configure
 
 A Maven multi module project is realized by defining a root/super/parent POM (of packaging type `pom`) with a list of modules (which are in fact subfolders with custom POMs). On top of that it is possible that POMs (of modules) inherit (and possibly overwrite) the properties of their parent POM, which makes it easy to maintain a simple and clear project configuration.
 
-The modules of SHOGun2 are structured in the following manner:
+The modules of SHOGun2 are structured in the following way:
 
 * **[shogun2](https://github.com/terrestris/shogun2/tree/master/src)** (`pom`, root)
   * **[core](https://github.com/terrestris/shogun2/tree/master/src/shogun2-core)** (`pom`, the core-module, which has submodules again)
