@@ -47,4 +47,4 @@ If you open Eclipse now, you can go to `File -> Import -> Existing Projects into
 
 You now should see some projects (one for each with packaging `jar`) that you can import by clicking on `Finish import`.
 
-In case of a successful import, dependent projects/modules should reference each other, which is very nice, because changes in Module A will immediately be available in any module that depends on Module A. For example, you could check, if the DAO-Project references the Model-project by `right-clicking on the DAO-project -> Properties -> Java Build Path`. In the `Projects`-Tab there should be an entry for the `shogun2-model`-project.
+In case of a successful import, dependent projects/modules should reference each other, which is very nice, because changes in `Module X` will immediately be available in any module that depends on `Module X`. For example, you could check, if the DAO-Project references the Model-project by `right-clicking on the DAO-project -> Properties -> Java Build Path`. In the `Projects`-Tab there should be an entry for the `shogun2-model`-project.
