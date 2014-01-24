@@ -1,5 +1,25 @@
+This page describes how you get started with the development of SHOGun2. It is assumed that you are using a Linux-based operating system with a command line interface (CLI). Furthermore, we illustrate the usage of [Eclipse](http://www.eclipse.org/) with an integrated [Tomcat](http://tomcat.apache.org/) servlet container.
+
 ### Checking out the sources
-1. Lorem ipsum dolorem...
+At first, you have to check out [the sources of SHOGun2](https://github.com/terrestris/shogun2):
+
+Go to your (Eclipse-)workspace directory...
+
+```
+$ cd /your/workspace/directory
+```
+
+... and checkout the sources from github:
+
+```
+$ git clone https://github.com/terrestris/shogun2.git
+```
+
+A new folder `shogun2` should have been created. Enter this directory:
+
+```
+$ cd shogun2
+```
 
 ### Building with maven
 
