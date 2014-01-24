@@ -2,7 +2,7 @@ This page provides basic information about the SHOGun2 project.
 
 ### What is SHOGun2?
 
-SHOGun2 is a Java based framework to create Web-[[GIS|http://en.wikipedia.org/wiki/Geographic_information_system]] applications.
+SHOGun2 is a Java based framework to create Web[[GIS|http://en.wikipedia.org/wiki/Geographic_information_system]] applications.
 
 It is (respectively will be) based on several high-quality Open Source frameworks, such as
 
@@ -31,7 +31,7 @@ More information about Maven is available here: http://maven.apache.org/
 
 #### Servlet Container and IDE
 
-As SHOGun2 is usually used to create WebGIS applications, you will also need some kind of servlet container. If you will follow the [[Quickstart|getting-started]] tutorial in this wiki, we recommmend to use
+As SHOGun2 is usually used to create Web[[GIS|http://en.wikipedia.org/wiki/Geographic_information_system]] applications, you will also need some kind of servlet container. If you will follow the [[Quickstart|getting-started]] tutorial in this wiki, we recommmend to use
 
 * [[Tomcat 7|http://tomcat.apache.org/]]
 * [[Eclipse IDE|http://www.eclipse.org/]]
