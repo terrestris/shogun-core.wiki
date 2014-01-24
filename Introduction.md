@@ -14,7 +14,7 @@ It is (respectively will be) based on several high-quality Open Source framework
 
 ### Tools and requirements
 
-SHOGun2 is based on Java and managed with Maven. As you will probably create Web-[[GIS|http://en.wikipedia.org/wiki/Geographic_information_system]] applications, you will also need some kind of servlet container, which can ideally be integrated into your IDE. We are using Tomcat and Eclipse for those purposes.
+SHOGun2 is based on Java and managed with Maven. As you will probably create Web[[GIS|http://en.wikipedia.org/wiki/Geographic_information_system]] applications, you will also need some kind of servlet container, which can ideally be integrated into your IDE. We are using Tomcat and Eclipse for those purposes.
 
 #### Java
 We recommend to use the [Java Development Kit (JDK) 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html) for the development of SHOGun2.
