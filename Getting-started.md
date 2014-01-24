@@ -1,4 +1,6 @@
-This page describes how you get started with the development of SHOGun2. It is assumed that you are using a Linux-based operating system with a command line interface (CLI). Furthermore, we illustrate the usage of [Eclipse](http://www.eclipse.org/) with an integrated [Tomcat](http://tomcat.apache.org/) servlet container.
+This page describes how you get started with the development of SHOGun2.
+
+It is assumed that you know the [basic concepts of this projects design](Basic-concepts) and you are using a Linux-based operating system with a command line interface (CLI). Furthermore, we illustrate the usage of [Eclipse](http://www.eclipse.org/) with an integrated [Tomcat](http://tomcat.apache.org/) servlet container.
 
 ### Checking out the sources
 At first, you have to check out [the sources of SHOGun2](https://github.com/terrestris/shogun2):
