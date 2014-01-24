@@ -5,6 +5,7 @@ Below you will find an overview of the content of this wiki:
 * [[Introduction|Introduction]]
   * [[What is SHOGun2?|Introduction#wiki-what-is-shogun2]]
   * [[Tools and Requirements|Introduction#wiki-tools-and-requirements]]
+* [[Basic Concepts|Basic-concepts]]
 * [[Getting started|Getting-started]]
   * [[Checking out the sources|Getting-started#wiki-checking-out-the-sources]]
   * [[Building with maven|Getting-started#wiki-checking-out-the-sources]]
