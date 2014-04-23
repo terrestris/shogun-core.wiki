@@ -17,10 +17,10 @@ $ cd /your/workspace/directory
 $ git clone https://github.com/terrestris/shogun2.git
 ```
 
-A new folder `shogun2` should have been created. Enter this directory:
+A new folder `shogun2` should have been created. Enter the `src`-folder (which contains the root-`pom.xml`) in that directory:
 
 ```
-$ cd shogun2
+$ cd shogun2/src
 ```
 
 ### Building with maven
