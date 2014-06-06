@@ -10,7 +10,8 @@ Below you will find an overview of the contents:
   * [[Checking out the sources|Getting-started#wiki-checking-out-the-sources]]
   * [[Building with maven|Getting-started#wiki-checking-out-the-sources]]
   * [[Using Eclipse with integrated Tomcat|Getting-started#wiki-using-eclipse-with-integrated-tomcat]]
-    * [[Generate a SHOGun2-based web application|Getting-started#generate-a-shogun2-based-web-application]]
+  * [[Generate a SHOGun2-based web application|Getting-started#generate-a-shogun2-based-web-application]]
+  * [[Run a SHOGun2-based web application on a Tomcat (in Eclipse)|Getting-started#run-a-shogun2-based-web-application-on-a-tomcat-in-eclipse]]
 * Source Code
   * Code structure
   * Used Frameworks
