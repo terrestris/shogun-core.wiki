@@ -48,13 +48,13 @@ Based on a [[SHOGun2-based webapplication, that was built with the shogun2-webap
 </servlet-mapping>
 ```
 
-- Have a look at the index.html:
+- Have a look at the `index.html`:
 
 ```
 <script type="text/javascript" src="action/api.js"></script>
 ```
 
-- Have a look at this file (use api-debug.js here as it is better to read):
+- Have a look at this file (use `api-debug.js` here as it is better to read):
 
 ```
 http://localhost:8080/{{YOUR SERVLET}}/action/api-debug.js
