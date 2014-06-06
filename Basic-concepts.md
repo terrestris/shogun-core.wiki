@@ -82,16 +82,7 @@ http://localhost:8080/{{YOUR SERVLET}}/shogun2/model/User.js
 ModelGenerator.writeModel(request, response, clazz, OutputFormat.EXTJS4, IncludeValidation.BUILTIN, true);
 ```
 
-- Keep in mind that you have to configure your servlet correctly to make this work:
-
-```
-<servlet-mapping>
-    <servlet-name>{{YOUR SERVLET}}</servlet-name>
-    <url-pattern>/shogun2/model/*</url-pattern>
-</servlet-mapping>
-```
-
-- You should also have a look at the annotations in the [[SHOGun2-models|https://github.com/terrestris/shogun2/tree/master/src/shogun2-core/shogun2-model/src/main/java/de/terrestris/shogun2/model]], e.g.
+- You should have a look at the annotations in the [[SHOGun2-models|https://github.com/terrestris/shogun2/tree/master/src/shogun2-core/shogun2-model/src/main/java/de/terrestris/shogun2/model]], e.g.
 
 ```
 @Model(value = "shogun2.model.User",
@@ -100,5 +91,15 @@ ModelGenerator.writeModel(request, response, clazz, OutputFormat.EXTJS4, Include
 	updateMethod = "userService.saveOrUpdateCollection",
 	destroyMethod = "userService.deleteCollection")
 ```
+
+- According to the value in the `@Model` annotation, you have to configure your servlet correctly to make this work:
+
+```
+<servlet-mapping>
+    <servlet-name>{{YOUR SERVLET}}</servlet-name>
+    <url-pattern>/shogun2/model/*</url-pattern>
+</servlet-mapping>
+```
+
 
 You should also have a look at **[[this documentation|https://github.com/ralscha/extdirectspring/wiki/ModelGenerator]]**!
