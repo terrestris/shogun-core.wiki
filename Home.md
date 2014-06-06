@@ -1,6 +1,6 @@
-Welcome to the SHOGun2 wiki. This document is intended for developers who would like to support the development of this software.
+Welcome to the SHOGun2 wiki.
 
-Below you will find an overview of the content of this wiki:
+Below you will find an overview of the contents:
 
 * [[Introduction|Introduction]]
   * [[What is SHOGun2?|Introduction#wiki-what-is-shogun2]]
@@ -15,5 +15,3 @@ Below you will find an overview of the content of this wiki:
   * Code structure
   * Used Frameworks
   * Code conventions
-
-**This wiki will soon be filled with additionial content!**
