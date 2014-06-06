@@ -40,4 +40,4 @@ as this is the scenario described in the tutorial.
 
 Other considerable servlet containers would be [[JBoss|http://www.jboss.org/]], [[GlassFish|https://glassfish.java.net/]] or [[Jetty|http://www.eclipse.org/jetty/]] but we never tried them with SHOGun2.
 
-If you are using SHOGun2 with a different IDE and/or servlet container, feel free to send us some feedback: info@terrestris.de
+If you are using SHOGun2 with a different IDE and/or servlet container or if you have any questions, feel free to contact the mailing lists: shogun-dev@googlegroups.com or shogun-users@googlegroups.com
