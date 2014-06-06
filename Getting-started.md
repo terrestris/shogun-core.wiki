@@ -33,7 +33,7 @@ $ mvn clean install
 
 to install all SHOGun2-artifacts to your local maven repository.
 
-### Using SHOGun2 with Eclipse and an integrated Tomcat
+### Using SHOGun2 with Eclipse
 
 Execute
 
@@ -49,7 +49,7 @@ You now should see some projects that you can import by clicking on `Finish impo
 
 In case of a successful import, dependent projects/modules should reference each other, which is very nice, because changes in `Module X` will immediately be available in any module that depends on `Module X`. For example, you could check, if the DAO-Project references the Model-project by `right-clicking on the DAO-project -> Properties -> Java Build Path`. In the `Projects`-Tab you should see an entry for the `shogun2-model`-project.
 
-#### Generate a SHOGun2-based web application
+### Generate a SHOGun2-based web application
 
 If you have installed the maven artifacts to your local repository, you can create a SHOGun2-based webapp-project by executing the following command (ideally in your workspace directory):
 
@@ -66,7 +66,11 @@ You will be asked for some values:
 
 Confirm the creation of the SHOGun2-based webapp by entering `Y`.
 
-You will now have new folder with the name of the previously entered `artifactId`. Enter this directory and again, execute:
+You will now have new folder with the name of the previously entered `artifactId`.
+
+### Run a SHOGun2-based web application on a Tomcat (in Eclipse)
+
+Enter this directory and again, execute:
 
 ```
 $ mvn eclipse:clean eclipse:eclipse
@@ -78,4 +82,10 @@ In Eclipse, you can import the generated webapp the same way as above:
 File -> Import -> Existing Projects into Workspace
 ```
 
-In case you have a tomcat integrated in your Eclipse, you can run the (imported) webapp by right-clicking and select `Run as -> Run on server`. After a few seconds, a simple login form should appear. You can enter any values here to login to the system.
+In case you have a tomcat integrated in your Eclipse, you can run the (imported) webapp by right-clicking the project and selecting
+
+```
+Run as -> Run on server
+```
+
+After a few seconds, a simple login form should appear. You can enter any values here to login to your SHOGun2-based web application.
