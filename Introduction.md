@@ -10,7 +10,7 @@ It is (respectively will be) based on several high-quality Open Source framework
   - [**[H]** ibernate](http://hibernate.org)
   - [**[O]** penLayers](http://openlayers.org)
   - [**[G]** eoExt](http://geoext.org)
-  - [**[un]** d andere](http://translate.google.de/#de/en/und%20andere...)
+  - **[un]** counted others, originally [**[un]** d andere](http://translate.google.de/#de/en/und%20andere...)
 
 ### Tools and requirements
 
