@@ -35,7 +35,7 @@ SHOGun2 makes use of the ExtDirect technology. ExtDirect is a technology, that a
 
 SHOGun2 uses the [[extdirectspring framework|https://github.com/ralscha/extdirectspring]] to connect the Ext4 frontend with the Java/Spring backend. You will find useful information about this framework in its [[wiki|https://github.com/ralscha/extdirectspring/wiki]].
 
-#### Understanding how ExtDirect works with SHOGun2 and Ext4
+#### Understand how ExtDirect works with SHOGun2
 
 Based on a [[SHOGun2-based webapplication, that was built with the shogun2-webapp-archetype|Getting-started#generate-a-shogun2-based-web-application]], we will illustrate how ExtDirect works:
 
