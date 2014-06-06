@@ -90,3 +90,15 @@ ModelGenerator.writeModel(request, response, clazz, OutputFormat.EXTJS4, Include
     <url-pattern>/shogun2/model/*</url-pattern>
 </servlet-mapping>
 ```
+
+- You should also have a look at the annotations in the [[SHOGun2-models|https://github.com/terrestris/shogun2/tree/master/src/shogun2-core/shogun2-model/src/main/java/de/terrestris/shogun2/model]], e.g.
+
+```
+@Model(value = "shogun2.model.User",
+	readMethod = "userService.findWithSortingAndPagingExtDirect",
+	createMethod = "userService.saveOrUpdateCollection",
+	updateMethod = "userService.saveOrUpdateCollection",
+	destroyMethod = "userService.deleteCollection")
+```
+
+You should also have a look at **[[this documentation|https://github.com/ralscha/extdirectspring/wiki/ModelGenerator]]**!
