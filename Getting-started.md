@@ -66,4 +66,16 @@ You will be asked for some values:
 
 Confirm the creation of the SHOGun2-based webapp by entering `Y`.
 
-You will now have new folder with the name of the previously entered `artifactId`.
+You will now have new folder with the name of the previously entered `artifactId`. Enter this directory and again, execute:
+
+```
+$ mvn eclipse:clean eclipse:eclipse
+```
+
+In Eclipse, you can import the generated webapp the same way as above:
+
+```
+File -> Import -> Existing Projects into Workspace
+```
+
+In case you have a tomcat integrated in your Eclipse, you can run the (imported) webapp by right-clicking and select `Run as -> Run on server`. After a few seconds, a simple login form should appear. You can enter any values here to login to the system.
