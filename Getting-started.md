@@ -70,7 +70,7 @@ You will now have new folder with the name of the previously entered `artifactId
 
 ### Run a SHOGun2-based web application on a Tomcat (in Eclipse)
 
-Enter this directory and again, execute:
+Enter the directory from the previous step and again, execute:
 
 ```
 $ mvn eclipse:clean eclipse:eclipse
