@@ -33,7 +33,7 @@ $ mvn clean install
 
 to install all SHOGun2-artifacts to your local maven repository.
 
-### Using Eclipse with integrated Tomcat
+### Using SHOGun2 with Eclipse and an integrated Tomcat
 
 Execute
 
@@ -49,4 +49,21 @@ You now should see some projects that you can import by clicking on `Finish impo
 
 In case of a successful import, dependent projects/modules should reference each other, which is very nice, because changes in `Module X` will immediately be available in any module that depends on `Module X`. For example, you could check, if the DAO-Project references the Model-project by `right-clicking on the DAO-project -> Properties -> Java Build Path`. In the `Projects`-Tab you should see an entry for the `shogun2-model`-project.
 
-**This page will soon be filled with informations on how to use the shogun2-webapp-archetype in combination with Tomcat/Eclipse.**
+#### Generate a SHOGun2-based web application
+
+If you have installed the maven artifacts to your local repository, you can create a SHOGun2-based webapp-project by executing the following command (ideally in your workspace directory):
+
+```
+$ mvn archetype:generate -DarchetypeCatalog=local -DarchetypeGroupId=de.terrestris -DarchetypeArtifactId=shogun2-webapp-archetype
+```
+You will be asked for some values:
+
+- `groupId`: Identifies the (web-)project you are about to create. You should use a domain name you control. [More info here.](http://maven.apache.org/guides/mini/guide-naming-conventions.html)
+- `artifactId`: Name of your artifact without version.
+- `version`: The version of your artifact.
+- `package`: The (base) package of your Java classes. You should use a domain name you control. 
+- `webapp-name`: A Name for the webapp you create (Whitespace allowed)
+
+Confirm the creation of the SHOGun2-based webapp by entering `Y`.
+
+You will now have new folder with the name of the previously entered `artifactId`.
