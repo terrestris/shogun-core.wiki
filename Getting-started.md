@@ -51,10 +51,13 @@ In case of a successful import, dependent projects/modules should reference each
 
 ### Generate a SHOGun2-based web application
 
-If you have installed the maven artifacts to your local repository, you can create a SHOGun2-based webapp-project by executing the following command (ideally in your workspace directory):
+If you have installed the maven artifacts to your local repository, you can create a SHOGun2-based webapp-project by executing the following command (ideally in your Eclipse workspace directory):
 
 ```
-$ mvn archetype:generate -DarchetypeCatalog=local -DarchetypeGroupId=de.terrestris -DarchetypeArtifactId=shogun2-webapp-archetype
+$ mvn archetype:generate \
+    -DarchetypeCatalog=local \
+    -DarchetypeGroupId=de.terrestris \
+    -DarchetypeArtifactId=shogun2-webapp-archetype
 ```
 You will be asked for some values:
 
