@@ -36,5 +36,6 @@ Participants
       * Review will follow at the start of the next week.
       * Very important as main functionality isn't fully provided without this being merged (or something appropriate)
       * The PSC agrees that the review process of such a 'trivial'/'small' cvhange is too hard and should nbe made easier
-      * We need some sort of 
+      * The reason is the currently 'unstructured' usage of various fetch-types
+      * We need some sort of guideline here.
       
