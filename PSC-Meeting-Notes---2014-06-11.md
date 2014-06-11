@@ -38,4 +38,19 @@ Participants
       * The PSC agrees that the review process of such a 'trivial'/'small' cvhange is too hard and should nbe made easier
       * The reason is the currently 'unstructured' usage of various fetch-types
       * We need some sort of guideline here.
+  * getAppContext
+    * CM raises issue with securuity annotation and missing real functionality (empty HashMap being returnd plus logged in user)
+      * CM will create one or more PRs too change that method as outlibned below
+        * Secured for anon
+        * Hashmap will have the keys `maplayers`, 'mapcponfig' & `modules`
+```java
+  appDataMap.put("mapConfig", user.getMapConfig());
+  appDataMap.put("mapLayers", appMapLayers);
+  appDataMap.put("modules", appModules);
+```
+        * MJ agrees with the general structure of the above and is willing to provide a review
+
+
+# Ad 3.2: Next steps SHOGun2
+  * 
       
