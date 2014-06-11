@@ -30,3 +30,11 @@ Participants
   * If some topics are not fit for the genral public we reserve the right to speak about these only with PSC-members
    
 
+# Ad 3.1: Next steps SHOGun
+  * Current PRs
+    * https://github.com/terrestris/shogun/pull/49 (layzy-Loading Users-Modules)
+      * Review will follow at the start of the next week.
+      * Very important as main functionality isn't fully provided without this being merged (or something appropriate)
+      * The PSC agrees that the review process of such a 'trivial'/'small' cvhange is too hard and should nbe made easier
+      * We need some sort of 
+      
