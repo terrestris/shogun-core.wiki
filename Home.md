@@ -1,4 +1,4 @@
-Welcome to the SHOGun2 wiki.
+# Welcome to the SHOGun2 wiki.
 
 Below you will find an overview of the contents:
 
@@ -16,3 +16,6 @@ Below you will find an overview of the contents:
   * [[Using Eclipse with integrated Tomcat|Getting-started#wiki-using-shogun2-with-eclipse]]
   * [[Generate a SHOGun2-based web application|Getting-started#generate-a-shogun2-based-web-application]]
   * [[Run a SHOGun2-based web application on a Tomcat (in Eclipse)|Getting-started#run-a-shogun2-based-web-application-on-a-tomcat-in-eclipse]]
+
+# PSC Meeting Notes
+  * [[PSC Meeting Notes - 2014-06-11]]
