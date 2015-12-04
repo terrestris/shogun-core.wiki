@@ -91,4 +91,4 @@ In case you have a tomcat integrated in your Eclipse, you can run the (imported)
 Run as -> Run on server
 ```
 
-After a few seconds, a simple login form should appear. You can enter any values here to login to your SHOGun2-based web application.
+After a few seconds, a simple login form should appear. You can login to your SHOGun2-based web application with user ``admin`` and password ``shogun2``.
