@@ -35,7 +35,7 @@ to install all SHOGun2-artifacts to your local maven repository.
 
 ### Using SHOGun2 with Eclipse
 
-For this step you can alternatively use in Eclipse integrated plug-in [m2e](http://www.eclipse.org/m2e/) as described [here](Getting-started#using-shogun2-with-eclipse-m2e-plug-in).
+For this and next step you can alternatively use in Eclipse integrated plug-in [m2e](http://www.eclipse.org/m2e/) as described [here](Getting-started#using-shogun2-with-eclipse-m2e-plug-in).
 
 Execute
 
