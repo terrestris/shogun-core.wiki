@@ -53,6 +53,9 @@ In case of a successful import, dependent projects/modules should reference each
 
 ### Generate a SHOGun2-based web application
 
+**Note:**
+Skip this block, if you've used m2e Eclipse plug-in in the previous step.
+
 If you have installed the maven artifacts to your local repository, you can create a SHOGun2-based webapp-project by executing the following command (ideally in your Eclipse workspace directory):
 
 ```
