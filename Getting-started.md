@@ -92,3 +92,15 @@ Run as -> Run on server
 ```
 
 After a few seconds, a simple login form should appear. You can login to your SHOGun2-based web application with user ``admin`` and password ``shogun2``.
+
+### Using SHOGun2 with Eclipse m2e plug-in
+Alternatively to executing of mvn commands from command line you can use the in Eclipse integrated plug-in [m2e](http://www.eclipse.org/m2e/) to create the project in Eclipse. 
+Please do the following steps to achieve this:
+* Make right-click somewhere in Package Explorer in Eclipse and choose ``` New... -> Other... -> Maven Project ```
+* Adjust default workspace location and/or working set if needed (this step can be skipped)
+* Select an archetype
+  * Ensure that ```Include snapshot archetypes``` property is checked - so shogun2-webapp-archetype will be also shown in the list and can be chosen
+* Provide ```GroupId``` (e.g. ```de.terrestris```) and ```ArtifactId``` (e.g. ```momo```) according to your project setup
+* (If ```properties avaliable from archetype``` grid doesn't include ```shogun2-parent-package```, restart Eclipse and do all the previous steps once again)
+* Provide ```webapp-name``` for your future application (this name will be used for WAR-file lately)
+* Click finish.
