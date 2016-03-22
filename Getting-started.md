@@ -105,4 +105,4 @@ Please do the following steps to achieve this:
 * Provide ```GroupId``` (e.g. ```de.terrestris```) and ```ArtifactId``` (e.g. ```momo```) according to your project setup
 * (If ```properties avaliable from archetype``` grid doesn't include ```shogun2-parent-package```, restart Eclipse and do all the previous steps once again)
 * Provide ```webapp-name``` for your future application (this name will be used for WAR-file lately)
-* Click finish.
+* After finish the new maven project with specified ```webapp-name``` will be created in your workspace.
