@@ -31,7 +31,7 @@ The modules of SHOGun2 are structured in the following way:
 
 SHOGun2 makes use of the ExtDirect technology. ExtDirect is a technology, that allows you to call backend-methods (in our case JAVA-based) from your frontend (JavaScript).
 
-[[Here|http://www.sencha.com/products/extjs/extdirect]] you will find some general information about ExtDirect.
+[[Here|https://docs.sencha.com/extjs/6.0.2/guides/backend_connectors/direct/specification.html]] you will find some general information about ExtDirect.
 
 SHOGun2 uses the [[extdirectspring framework|https://github.com/ralscha/extdirectspring]] to connect the Ext4 frontend with the Java/Spring backend. You will find useful information about this framework in its [[wiki|https://github.com/ralscha/extdirectspring/wiki]].
 
